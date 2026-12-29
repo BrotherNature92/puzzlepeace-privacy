@@ -1,0 +1,11 @@
+__pycache__/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
